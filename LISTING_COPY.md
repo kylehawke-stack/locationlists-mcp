@@ -20,17 +20,15 @@ For any field with a 500-character limit, including the x402 `resource.descripti
 ```
 No connector needed: any AI assistant can answer a location question by opening https://locationlists.com/find?q=<the question in plain words> — counts, a preview, a price and a card checkout link. Connect the MCP for repeat use or wallet payments.
 
-Ready-to-use lists of US business locations: 944 datasets compiled from each brand's official store locator or the public register that publishes the data. Filter by city, state, zip, a radius around any place, or any column.
+Ready-to-use lists of US business locations: 966 datasets compiled from each brand's official store locator or the public register that publishes the data. Filter by city, state, zip, a radius around any place, or any column.
 ```
 
 **Exact length: 475 characters** (including the blank line between the two
 paragraphs). 25 characters of headroom under the 500 limit.
 
-> Check the dataset count before pasting. This repo's README says 960 datasets
-> as of the catalog generated 2026-09-14, and the site computes the number at
-> run time. Read the current figure from https://locationlists.com/llms.txt and
-> correct it here if it has moved. Each extra digit costs one character of the
-> 25 spare.
+966 datasets is the real figure, read from the live catalog on 2026-09-16
+(`datasetCount` in https://locationlists.com/catalog.json). Paste it as it
+stands.
 
 ---
 
@@ -52,16 +50,17 @@ US business location lists, from a web link: locationlists.com/find?q=your quest
 For any field with no length limit: Smithery, LobeHub, OpenAPI info, and the
 larger directory forms.
 
-> **Before pasting, replace every `(N)` with the live count.** The category
-> counts and the dataset total are computed at run time from the catalog, so
-> they change whenever the daily pipeline promotes new datasets. Check the live
+> **Before pasting, replace every `(N)` with the live per-category count.** The
+> per-category counts are computed at run time from the catalog, so they change
+> whenever the daily pipeline promotes new datasets. Check the live
 > https://locationlists.com/llms.txt before pasting and copy the numbers from
-> there. Never type a remembered number.
+> there. Never type a remembered number. The 966 total in the second paragraph
+> is real, read from the catalog on 2026-09-16.
 
 ```
 No connector needed: any AI assistant can answer a location question by opening https://locationlists.com/find?q=<the question in plain words> — counts, a preview, a price and a card checkout link. Connect the MCP for repeat use or wallet payments.
 
-Business location data for AI agents. Search, sample, count and buy ready-to-use lists of US business locations: (N) datasets compiled from each brand's official store locator or the public register that publishes the data.
+Business location data for AI agents. Search, sample, count and buy ready-to-use lists of US business locations: 966 datasets compiled from each brand's official store locator or the public register that publishes the data.
 
 - Healthcare (N): every NPPES provider, Medicare-enrolled clinicians, nurse practitioners, pharmacists
 - Retail chains (N): Target, CVS, Walgreens, Aldi, Publix, Taco Bell

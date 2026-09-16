@@ -18,7 +18,7 @@ Everything below is for repeat use and wallet payments.
 
 Listed on [Smithery](https://smithery.ai/servers/kylehawke/LocationLists) · [Glama](https://glama.ai/mcp/connectors/io.github.kylehawke-stack/locationlists) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=locationlists) · [x402scan](https://www.x402scan.com/server/f7b05cea-646f-4adc-b5aa-299aba75bbf6)
 
-Business location data for AI agents. Search, sample, count and buy ready-to-use lists of US business locations: 960 datasets compiled from each brand's official store locator or the public register that publishes the data.
+Business location data for AI agents. Search, sample, count and buy ready-to-use lists of US business locations: 966 datasets compiled from each brand's official store locator or the public register that publishes the data.
 
 Filter by city, state, zip, a radius around any place, or any column in the file. Buy a full CSV by card, or let an agent pay per row or buy the whole file in USDC on Base via x402, with no account or API key. A failed or empty query costs nothing.
 
@@ -35,9 +35,9 @@ This repository holds the registry listing (`server.json`) and client setup note
 
 ## What is in the catalog
 
-Figures are read from the live [`catalog.json`](https://locationlists.com/catalog.json) (generated 2026-09-14):
+Figures are read from the live [`catalog.json`](https://locationlists.com/catalog.json) (generated 2026-09-16):
 
-- 960 datasets plus 1 bundle, 15,190,621 US business locations in total (overlapping slices counted once)
+- 966 datasets plus 2 bundles, 15,184,612 US business locations in total (overlapping slices counted once)
 - Categories: Breakfast, Equipment, Financial, Furniture, Government, Grills, Hardware, Healthcare, Industrial, Mattresses, Nonprofits, Other Transactions, Outdoor Furniture, Retail
 - Each dataset is compiled from the official locator, association directory or public register that publishes it
 - One-time prices from $9 to $1,299 per dataset, by record count
