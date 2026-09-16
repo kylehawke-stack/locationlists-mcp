@@ -1,5 +1,19 @@
 # LocationLists MCP server
 
+No connector needed: any AI assistant can answer a location question by opening https://locationlists.com/find?q=<the question in plain words> — counts, a preview, a price and a card checkout link. Connect the MCP for repeat use or wallet payments.
+
+## Answer from a link (no connector)
+
+Open the link. No account, no key, no setup. The answer comes back with how many locations match, a few real rows, the price and a checkout link.
+
+- 100 retail stores within 25 miles of Los Angeles: https://locationlists.com/find?category=retail&near=Los+Angeles+CA&radius=25&total=100
+- Dental practices in Richmond, VA: https://locationlists.com/find?dataset=dental-practice-list&city=Richmond&state=VA
+- STIHL dealers within a 30-minute drive of zip 23219: https://locationlists.com/find?dataset=stihl-dealers&near=23219&drive=30
+
+Or set no parameters at all and put the question itself in `q=`, in plain words.
+
+Everything below is for repeat use and wallet payments.
+
 [![LocationLists MCP server](https://glama.ai/mcp/connectors/io.github.kylehawke-stack/locationlists/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kylehawke-stack/locationlists)
 
 Listed on [Smithery](https://smithery.ai/servers/kylehawke/LocationLists) · [Glama](https://glama.ai/mcp/connectors/io.github.kylehawke-stack/locationlists) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=locationlists) · [x402scan](https://www.x402scan.com/server/f7b05cea-646f-4adc-b5aa-299aba75bbf6)

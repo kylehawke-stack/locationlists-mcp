@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "locationlists",
   "version": "1.2.0",
-  "description": "Business location data for AI agents: search, sample, count and buy US business location lists. Pay by card or per row in USDC via x402.",
+  "description": "No connector needed: any AI assistant can answer a location question by opening https://locationlists.com/find?q=<the question in plain words> — counts, a preview, a price and a card checkout link. Connect the MCP for repeat use or wallet payments. Ready-to-use lists of US business locations, compiled from each brand's official store locator or the public register that publishes the data. Filter by city, state, zip, a radius around any place, or any column. Pay by card, or per row in USDC via x402.",
   "author": {
     "name": "LocationLists",
     "email": "kyle@locationlists.com",
