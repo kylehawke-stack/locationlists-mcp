@@ -14,6 +14,8 @@ Or set no parameters at all and put the question itself in `q=`, in plain words.
 
 Everything below is for repeat use and wallet payments.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kylehawke-stack-locationlists-mcp-f4231698/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kylehawke-stack-locationlists-mcp-f4231698)
+
 [![LocationLists MCP server](https://glama.ai/mcp/connectors/io.github.kylehawke-stack/locationlists/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.kylehawke-stack/locationlists)
 
 Listed on [Smithery](https://smithery.ai/servers/kylehawke/LocationLists) · [Glama](https://glama.ai/mcp/connectors/io.github.kylehawke-stack/locationlists) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=locationlists) · [x402scan](https://www.x402scan.com/server/f7b05cea-646f-4adc-b5aa-299aba75bbf6)
